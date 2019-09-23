@@ -1,6 +1,8 @@
+[[Ensemble_Network_Connect|Ensemble_Network_Connect]]
 
 ***
 ### Ensemble_Network_Connect
+
 ### Ensemble_Network_Disconnect
 ### Ensemble_Network_IsOnline
 ***
