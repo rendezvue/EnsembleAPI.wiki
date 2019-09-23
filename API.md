@@ -123,7 +123,7 @@
 ### Ensemble_Network_Connect
 |c++|int Ensemble_Network_Connect(const char* ip);|
 |------|---|
-|argument|Ensemble의 IP 주소 string(char*)값|
+|argument|Ensemble의 IP 주소(v4) string(char*)값 <p>ex)"192.168.0.1"</p>|
 |return|접속 성공 : <br> 접속 실패 : |
 |설명|Ensemble 카메라에 접속 합니다.|
 ### Ensemble_Network_Disconnect
