@@ -1,4 +1,4 @@
-[[Ensemble_Network_Connect|Ensemble_Network_Connect]]
+[[Ensemble_Network_Connect|https://github.com/rendezvue/EnsembleAPI/wiki/API#ensemble_network_connect]]
 
 ***
 ### Ensemble_Network_Connect
