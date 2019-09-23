@@ -121,7 +121,11 @@
 
 ***
 ### Ensemble_Network_Connect
-
+|c++|int Ensemble_Network_Connect(const char* ip);|
+|------|---|
+|argument|Ensemble의 IP 주소 string(char*)값|
+|return|접속 성공 : <br> 접속 실패 : |
+|설명|Ensemble 카메라에 접속 합니다.|
 ### Ensemble_Network_Disconnect
 ### Ensemble_Network_IsOnline
 ***
